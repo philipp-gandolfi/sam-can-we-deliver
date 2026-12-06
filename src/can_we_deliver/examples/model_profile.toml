@@ -1,0 +1,12 @@
+# SYNTHETIC: an invented 20-person machine shop in Illinois.
+naics = ["332710", "332721"]
+certifications = ["SBA"]
+prep_days = 12
+proposal_cost_per_day = 600.0
+weekly_capacity = 300
+compliance_costs = { "CMMC Level 2" = 30000.0 }
+
+[freight_per_shipment]
+IL = 250.0
+IN = 450.0
+WI = 500.0

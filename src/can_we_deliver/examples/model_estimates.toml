@@ -1,0 +1,27 @@
+# SYNTHETIC: what each invented notice states in its attachments, and the invented firm's unit cost.
+[notice.SYN-0001]
+quantity = 4000
+delivery_weeks = 8
+estimated_value = 120000.0
+unit_cost = 21.0
+
+[notice.SYN-0002]
+quantity = 400
+delivery_weeks = 6
+estimated_value = 18000.0
+unit_cost = 21.0
+
+[notice.SYN-0003]
+quantity = 2000
+delivery_weeks = 10
+estimated_value = 34000.0
+unit_cost = 9.5
+
+[notice.SYN-0004]
+quantity = 600
+delivery_weeks = 12
+estimated_value = 54000.0
+unit_cost = 38.0
+requirements = ["CMMC Level 2"]
+
+[notice.SYN-0005]

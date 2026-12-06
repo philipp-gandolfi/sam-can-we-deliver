@@ -1,0 +1,7 @@
+[
+  {"noticeId": "SYN-0001", "title": "SYNTHETIC Machined aluminum brackets, 4,000 each", "type": "Solicitation", "naicsCode": "332710", "typeOfSetAside": "SBA", "responseDeadLine": "2027-02-05T16:00:00-05:00", "placeOfPerformance": {"state": {"code": "TX"}}},
+  {"noticeId": "SYN-0002", "title": "SYNTHETIC Machined brackets, aluminum, 400 each", "type": "Solicitation", "naicsCode": "332710", "typeOfSetAside": "SBA", "responseDeadLine": "2027-02-05T16:00:00-05:00", "placeOfPerformance": {"state": {"code": "IL"}}},
+  {"noticeId": "SYN-0003", "title": "SYNTHETIC Precision turned pins, 2,000 each", "type": "Combined Synopsis/Solicitation", "naicsCode": "332721", "typeOfSetAside": "", "responseDeadLine": "2027-02-15T16:00:00-05:00", "placeOfPerformance": {"state": {"code": "IN"}}},
+  {"noticeId": "SYN-0004", "title": "SYNTHETIC Machined aluminum housings, controlled drawings", "type": "Solicitation", "naicsCode": "332710", "typeOfSetAside": "", "responseDeadLine": "2027-02-20T12:00:00-05:00", "placeOfPerformance": {"state": {"code": "WI"}}},
+  {"noticeId": "SYN-0005", "title": "SYNTHETIC Market research: CNC machined parts capacity", "type": "Sources Sought", "naicsCode": "332710", "typeOfSetAside": "", "responseDeadLine": "2027-02-01T12:00:00-05:00", "placeOfPerformance": {"state": {"code": "WI"}}}
+]

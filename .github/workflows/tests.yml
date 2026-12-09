@@ -17,6 +17,7 @@ jobs:
   tests:
     # The job names "Python 3.11" to "Python 3.13" are the required checks
     # in .github/rulesets/protect-main.json. Rename both together.
+    # .gitlab-ci.yml repeats these steps for GitLab CI; change both together.
     name: Python ${{ matrix.python }}
     runs-on: ubuntu-latest
     timeout-minutes: 15

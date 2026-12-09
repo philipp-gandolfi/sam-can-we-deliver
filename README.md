@@ -74,6 +74,8 @@ mypy
 pytest -q
 ```
 
+The same checks and the demo command run on Python 3.11 to 3.13 in GitHub Actions ([`tests.yml`](.github/workflows/tests.yml)) and in GitLab CI ([`.gitlab-ci.yml`](.gitlab-ci.yml)), so a copy of this repository on GitLab tests itself the same way.
+
 ## Status: alpha
 
 No SAM.gov login, key or download: everything runs on the bundled synthetic files. Notices, the firm, unit costs and estimates are invented. A real bid decision also weighs risk, past performance and price competition, which this example does not model.
